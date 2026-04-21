@@ -1,0 +1,25 @@
+<div class="container mt-5 col-md-5">
+<div class="card p-4 shadow">
+
+<h3>Log Commute</h3>
+
+<form [formGroup]="form" (ngSubmit)="save()">
+
+<select class="form-control mb-3" formControlName="mode">
+<option value="1">🚴 Bicycle</option>
+<option value="2">🚌 Bus</option>
+<option value="3">🚶 Walk</option>
+<option value="4">🚗 Carpool</option>
+</select>
+
+<input class="form-control mb-3" placeholder="Miles" formControlName="miles">
+
+<input type="date" class="form-control mb-3" formControlName="date">
+
+<button class="btn btn-success w-100">Submit</button>
+
+</form>
+
+</div>
+</div>
+<app-sidebar></app-sidebar>

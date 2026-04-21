@@ -1,0 +1,35 @@
+<div class="page">
+
+  <!-- 🏷️ Header -->
+  <div class="header">
+    <h1>🌍 Group Dashboard</h1>
+    <p>Track your eco groups, members, and carbon impact in one place</p>
+  </div>
+
+<div class="group-container">
+
+  @for (group of groups; track group.id) {
+    
+    <div class="card">
+    
+    <h2>{{ group.name }}</h2>
+
+    @if (group.description) {
+      <p>
+        {{ group.description }}
+      </p>
+    }
+
+    <div class="stats">
+      <p>👥 Members: {{ group.memberCount }}</p>
+      <p>🌱 Carbon Saved: {{ group.totalCarbonSavedLbs }} lbs</p>
+    </div>
+
+    </div>
+
+  }
+<button class="add-group-btn" routerLink="/create">
+  ➕ Create New Group   
+</button>
+
+</div>

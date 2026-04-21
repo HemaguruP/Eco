@@ -1,0 +1,13 @@
+h1 {
+  letter-spacing: -1px;
+}
+
+.card {
+  border: none;
+  border-radius: 16px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}

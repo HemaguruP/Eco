@@ -1,0 +1,96 @@
+/* 🌈 Page background (optional but recommended) */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #e8f5e9, #f1f8f6);
+}
+.page {
+  padding: 30px;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #eef7f2, #f9fffc);
+  min-height: 100vh;
+}
+
+/* 🏷️ Header */
+.header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+
+/* 📦 Container */
+.group-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  padding: 30px;
+}
+
+/* 🧊 Card */
+.card {
+  width: 260px;
+  padding: 18px;
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(8px);
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255,255,255,0.4);
+
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* ✨ Hover effect */
+.card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+/* 🏷️ Title */
+.card h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #1b5e20;
+}
+
+/* 📝 Description */
+.card p {
+  margin: 10px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* 📊 Stats container */
+.stats {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* 📈 Stats text */
+.stats p {
+  margin: 0;
+  font-size: 14px;
+  color: #2e7d32;
+  font-weight: 500;
+}
+
+/* 🎯 Small enhancement: icons alignment */
+.stats p::before {
+  margin-right: 6px;
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  .card {
+    width: 100%;
+    max-width: 320px;
+  }
+}

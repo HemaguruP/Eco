@@ -1,0 +1,22 @@
+.topbar{
+ background:#fff;
+ padding:20px 30px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-radius:20px;
+ margin-bottom:25px;
+}
+
+.top-actions{
+ display:flex;
+ align-items:center;
+ gap:15px;
+}
+
+.search-box{
+ border:none;
+ background:#f1f5f9;
+ padding:10px 15px;
+ border-radius:10px;
+}

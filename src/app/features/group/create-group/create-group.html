@@ -1,0 +1,27 @@
+<div class="form-page">
+
+  <h1>➕ Create New Group</h1>
+
+  <form [formGroup]="groupForm" (ngSubmit)="onSubmit()" class="form-card">
+
+    <!-- Name -->
+    <label>Group Name</label>
+    <input type="text" formControlName="name" placeholder="Enter group name">
+
+    <div class="error" *ngIf="groupForm.get('name')?.touched && groupForm.get('name')?.invalid">
+      Name is required (min 3 chars)
+    </div>
+
+    <!-- Description -->
+    <label>Description</label>
+    <textarea formControlName="description" placeholder="Enter description"></textarea>
+
+    <!-- Button -->
+    <button type="submit" routerLink="/addgrp">Create Group</button>
+
+    <!-- Success/Error -->
+    <p class="message">{{ successMessage }}</p>
+
+  </form>
+
+</div>

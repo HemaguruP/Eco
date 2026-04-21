@@ -1,0 +1,10 @@
+.register-link a {
+  color: #16a34a;
+  font-weight: 600;
+  text-decoration: none;
+  display: flex;
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+  justify-content: center;
+}

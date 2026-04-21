@@ -1,0 +1,72 @@
+/* 🌈 Page */
+.form-page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e8f5e9, #f6fff9);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* 🧾 Card */
+.form-card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  width: 320px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Labels */
+label {
+  font-size: 14px;
+  color: #333;
+}
+
+/* Inputs */
+input, textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Focus */
+input:focus, textarea:focus {
+  border-color: #2e7d32;
+}
+
+/* Button */
+button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  background: #2e7d32;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1b5e20;
+}
+
+/* Error */
+.error {
+  color: red;
+  font-size: 12px;
+}
+
+/* Message */
+.message {
+  text-align: center;
+  font-size: 13px;
+  color: #2e7d32;
+}

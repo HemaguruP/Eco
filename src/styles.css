@@ -1,1 +1,13 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  background: linear-gradient(to right, #f0fdf4, #ecfdf5);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.btn {
+  border-radius: 10px;
+}
+
+input {
+  height: 45px;
+  border-radius: 10px !important;
+}

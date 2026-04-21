@@ -1,0 +1,70 @@
+<div class="group-wrapper">
+
+  <!-- LEFT SIDE -->
+  <div class="main">
+
+    <h2>Create Group</h2>
+
+    <!-- Group Name -->
+    <input 
+      type="text" 
+      [(ngModel)]="groupName" 
+      placeholder="Enter group name" 
+    />
+    <!-- Add User -->
+    <div class="user-form">
+      <input 
+        type="text" 
+        [(ngModel)]="newUserName" 
+        placeholder="Enter user name" 
+      />
+        <input type="text" [(ngModel)]="description"
+        placeholder="Enter description"/>
+    </div>
+      <button 
+        (click)="addUser()" 
+        [disabled]="isLimitReached()"
+      >
+        ➕ Add User
+      </button>
+
+    </div>
+
+    <!-- Limit Warning -->
+    <p class="warning" *ngIf="isLimitReached()">
+      ⚠️ Max {{ maxUsers }} users allowed
+    </p>
+
+  </div>
+
+
+  
+
+  <div class="sidebar">
+
+  <h3>Group Members ({{ users.length }}/{{ maxUsers }})</h3>
+
+  @if (users.length === 0) {
+    <p>No users added yet</p>
+  }
+
+  @for (user of users; track $index) {
+
+    <div class="user-card">
+
+      <div class="avatar">
+        {{ user ? user[0].toUpperCase() : '?' }}
+      </div>
+
+      <div class="user-info">
+        <p class="username">{{ user }}</p>
+        <span class="role">Member</span>
+      </div>
+
+      <button (click)="removeUser($index)">✖</button>
+
+    </div>
+
+  }
+
+</div>

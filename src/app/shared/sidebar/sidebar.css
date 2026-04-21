@@ -1,0 +1,32 @@
+.sidebar{
+ width:250px;
+ height:100vh;
+ background:#ffffff;
+ padding:25px;
+ position:fixed;
+ left:0;
+ top:0;
+ box-shadow:0 0 20px rgba(0,0,0,.05);
+}
+
+.logo{
+ margin-bottom:40px;
+ font-weight:700;
+ color:#16a34a;
+}
+
+.sidebar a{
+ display:block;
+ padding:14px;
+ margin-bottom:10px;
+ border-radius:12px;
+ text-decoration:none;
+ color:#334155;
+ font-weight:600;
+ transition:.3s;
+}
+
+.sidebar a:hover{
+ background:#dcfce7;
+ color:#16a34a;
+}

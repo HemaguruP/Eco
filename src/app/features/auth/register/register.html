@@ -1,0 +1,34 @@
+<div class="page">
+
+  <div class="card">
+
+    <h2>Create Account</h2>
+
+    <form [formGroup]="form" (ngSubmit)="submit()">
+
+      <input type="text" formControlName="firstName" placeholder="First Name">
+
+      <input type="text" formControlName="lastName" placeholder="Last Name">
+
+      <input type="email" formControlName="email" placeholder="Email">
+
+      <input type="password" formControlName="password" placeholder="Password">
+
+      <input type="text" formControlName="homeLocation" placeholder="Home Location">
+
+      <input type="text" formControlName="officeLocation" placeholder="Office Location">
+
+      <input type="text" formControlName="groupId" placeholder="Group Id (Optional)">
+
+      <button type="submit" [disabled]="form.invalid" routerLink="/sidebar">Register</button>
+
+    </form>
+
+    <p class="login-link">
+      Already have an account?
+      <a routerLink="/login">Login</a>
+    </p>
+
+  </div>
+
+</div>
